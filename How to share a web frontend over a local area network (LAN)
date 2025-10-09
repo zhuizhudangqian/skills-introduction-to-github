@@ -1,0 +1,58 @@
+1. 必备软件与环境
+   
+    Node.js 和 npm/yarn
+
+    用于运行和构建前端项目。
+
+    下载地址：https://nodejs.org/
+
+    安装后确保命令 node -v 和 npm -v 正常。
+
+2. 依赖安装
+
+    在项目目录运行：
+
+    bash（下方代码）
+    npm install
+    安装 package.json 中定义的所有依赖。
+
+3. 项目构建工具Vite
+
+    通常已在 node_modules，不需额外单装。
+
+    可用命令 npm run dev（开发）或 npm run build（生产构建）。
+
+4. Caddy服务器程序
+
+    你的项目用 Caddy 部署，需下载 Caddy 可执行文件（不同系统版本）。
+
+    官网：https://caddyserver.com/download
+
+    也可以复制你已有的 caddy.exe。
+
+5. 配置文件
+
+    Caddyfile（或 Caddyfile.txt）必须和项目一起。
+
+    确保配置文件路径和内容正确。
+
+6. 配置PWA
+   
+    在项目根目录新建一个“public”文件夹。
+    
+    文件夹存放“manifest.json”配置文件以及“assets”资源文件夹。
+    
+ “assets”文件夹存放PWA项目各尺寸的启动图标
+
+
+*Powershell 命令*
+
+ipconfig    查看热点网卡IP
+
+npm run dev -- --host    将本地项目发布
+
+npm run build    将本地项目打包成静态资源
+
+.\caddy.exe run --config Caddyfile.txt    启动caddy，将HTTP变成HTTPS（注意需停止运行“npm run dev -- --host”命令）
+
+CTRL+C 停止
